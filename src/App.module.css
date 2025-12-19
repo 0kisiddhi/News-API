@@ -1,0 +1,148 @@
+.mainContainer {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  /* align-items: center; */
+  min-height: 100vh;
+  box-sizing: border-box;
+  background-color: rgb(246, 246, 236);
+}
+/*header.jsx*/
+
+.container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 3000;
+  background-color: rgb(246, 246, 236);
+}
+
+.header {
+  background-color: rgba(61, 61, 114, 0.982);
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px;
+
+  /* position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 3000; */
+}
+nav {
+  color: white;
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  margin: 10px;
+  margin-right: 20px;
+  /* align-items: center; */
+}
+nav button {
+  background-color: rgba(61, 61, 114, 0.982);
+  text-decoration: none;
+  transition: 0.5s ease;
+  border: none;
+  color: white;
+  text-decoration: underline;
+}
+nav button:hover {
+  transform: scale(1.2);
+  color: white;
+}
+.hammenu {
+  display: none;
+}
+.show {
+  display: flex !important;
+}
+button {
+  transition: 0.5s ease;
+  cursor: pointer;
+  padding: 5px 8px;
+}
+button:hover {
+  color: rgba(248, 3, 3, 0.982);
+}
+/*header.jsx responsive*/
+@media (max-width: 998px) {
+  .mainnav {
+    display: none;
+    flex-direction: row;
+    position: absolute;
+    top: 130px;
+    background-color: white;
+
+    left: 50%;
+    transform: translate(-50%);
+    width: 500px;
+    box-sizing: border-box;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    box-shadow: -5px 8px 21px -9px rgba(66, 68, 90, 1);
+    background-color: rgba(61, 61, 114, 0.982);
+    border-radius: 8px;
+  }
+
+  .hammenu {
+    display: block;
+  }
+  .onSearch {
+    width: 200px;
+  }
+}
+
+/* DASHBOARD CSS HAS STARTED*/
+/* CARD */
+.cardContainer {
+  margin-top: 120px;
+  padding: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+.card {
+  box-sizing: border-box;
+  box-shadow: -5px 8px 21px -9px rgba(66, 68, 90, 1);
+  padding: 10px;
+  border-radius: 5px;
+}
+img {
+  height: 200px;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.card h4 {
+  color: rgba(48, 48, 82, 0.982);
+}
+.card button {
+  background-color: rgba(61, 61, 114, 0.982);
+  color: white;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: 0.5s ease;
+  cursor: pointer;
+  padding: 5px 8px;
+}
+.card button:hover {
+  color: rgba(248, 3, 3, 0.982);
+}
+/* Search function*/
+.onSearch {
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+  top: 135px;
+  left: 50%;
+  padding: 10px;
+  transform: translate(-50%);
+  width: 350px;
+  border-radius: 8px;
+  box-shadow: -10px 10px 45px 5px rgba(0, 0, 0, 0.76);
+}

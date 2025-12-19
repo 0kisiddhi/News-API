@@ -1,3 +1,5 @@
+[view news api website](https://0kisiddhi.github.io/News-API/)
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
